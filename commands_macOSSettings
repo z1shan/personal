@@ -60,4 +60,4 @@ defaults write com.apple.dock "show-recents" -bool "false" && killall Dock
 defaults write com.apple.Terminal "FocusFollowsMouse" -bool "true" && killall Terminal
 
 : Reduce Corner Radius
-defaults write -g NSConvolutionOverride1 -float 8
+defaults write -g NSConvolutionOverride1 -float 10
