@@ -5,8 +5,8 @@ font-thicken = 1
 
 # Window
 window-decoration = true
-background-opacity = 0.75
-background-blur-radius = 25
+background-opacity = 0.60
+background-blur-radius = 30
 
 # Padding
 window-padding-x = 18
@@ -26,6 +26,3 @@ confirm-close-surface = false
 
 #shell
 shell-integration-features = ssh-terminfo
-
-
-
