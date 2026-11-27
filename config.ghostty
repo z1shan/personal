@@ -21,8 +21,8 @@ window-height = 32
 theme = Purplepeter
 macos-icon = glass
 
-#close-behaviour
+# close-behaviour
 confirm-close-surface = false
 
-#shell
+# shell
 shell-integration-features = ssh-terminfo
