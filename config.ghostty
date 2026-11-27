@@ -26,3 +26,5 @@ confirm-close-surface = false
 
 #shell
 shell-integration-features = ssh-terminfo
+
+
