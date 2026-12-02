@@ -61,3 +61,6 @@ defaults write com.apple.Terminal "FocusFollowsMouse" -bool "true" && killall Te
 
 : Reduce Corner Radius
 defaults write -g NSConvolutionOverride1 -float 10
+
+: Remove Float bar for macos 26
+Defaults write -g NSSplitViewItemSidebarDefaultsToFloatingAppearance -bool false
