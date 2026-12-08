@@ -50,9 +50,6 @@ defaults write com.apple.finder "ShowPathbar" -bool "true" && killall Finder
 :  Show File Extensions 
 defaults write NSGlobalDomain "AppleShowAllExtensions" -bool "true" && killall Finder
 
-:  Dock Icon Size 
-defaults write com.apple.dock "tilesize" -int "45" && killall Dock
-
 :  Disable Screenshot Shadow 
 defaults write com.apple.screencapture "disable-shadow" -bool "true"
 
