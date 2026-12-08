@@ -11,6 +11,9 @@ defaults write com.apple.screencapture type JPG
 :  Quick Hide Dock 
 defaults write com.apple.dock autohide-time-modifier -int 0;killall Dock
 
+: Dock Icon Size
+defaults write com.apple.dock tilesize -int 47 && killall Dock
+
 :  Reduce Font Smoothing 
 defaults -currentHost write -g AppleFontSmoothing -int 1
 
